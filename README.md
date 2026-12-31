@@ -89,8 +89,8 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1056" height="717" alt="image" src="https://github.com/user-attachments/assets/a42bab63-a263-4dc1-b81b-283116b93511" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Gostei bastante da experiência. Usando ele pude ampliar meu entendimento da funcionalidade de um agente
