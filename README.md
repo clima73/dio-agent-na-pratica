@@ -77,7 +77,7 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1034" height="591" alt="image" src="https://github.com/user-attachments/assets/ff89e693-8acc-45f6-8cbf-2248be6126e6" />
 
 ### Estudar
 
